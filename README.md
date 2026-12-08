@@ -139,7 +139,3 @@ The document index is built automatically on first run. To re-index after changi
 | "What happened in the news today?" | 🌐 Web search |
 
 ---
-
-## Credits
-
-- Original project: **Andrea** – (https://github.com/Slahnia/agentic-rag)
